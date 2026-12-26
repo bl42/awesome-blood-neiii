@@ -1005,6 +1005,12 @@
       "description": "Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8."
     },
     {
+      "name": "graphql-blood",
+      "category": "Libraries",
+      "url": "https://github.com/bl42/graphql-blood",
+      "description": "An experimental GraphQL server library with typed resolvers, DataLoader batching and HTTP routing."
+    },
+    {
       "name": "hnsw",
       "category": "Libraries",
       "url": "https://github.com/superintelligenceco/hnsw",
